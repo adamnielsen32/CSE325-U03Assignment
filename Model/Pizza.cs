@@ -1,4 +1,5 @@
 ﻿using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 
 namespace BlazingPizza
@@ -36,7 +37,7 @@ namespace BlazingPizza
 
         public string GetFormattedTotalPrice()
         {
-            return GetTotalPrice().ToString("0.00");
+            return GetTotalPrice().ToString("C", CultureInfo.GetCultureInfo("en-US"));
         }
     }
 }
